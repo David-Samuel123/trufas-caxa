@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Delícias do David - Entrega de Doces</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🍬 Delícias do David</h1>
+    <p>Peça seus doces favoritos sem sair de casa!</p>
+  </header>
+
+  <main>
+    <section id="menu">
+      <h2>Nosso Cardápio</h2>
+      <div class="grid">
+
+        <!-- TRUFAS (cada 4,00) -->
+        <div class="produto">
+          <h4>Trufa de Oreo</h4>
+          <p>R$ 4,00</p>
+          <div class="quantidade">
+            <button onclick="alterarQuantidade('quant-oreo', -1)">-</button>
+            <input id="quant-oreo" type="text" value="1" readonly />
+            <button onclick="alterarQuantidade('quant-oreo', 1)">+</button>
+          </div>
+          <button class="pedir" onclick="adicionarPedido('Trufa de Oreo', 4, 'quant-oreo')">Pedir</button>
+        </div>
+
+        <div class="produto">
+          <h4>Trufa de Leite Ninho</h4>
+          <p>R$ 4,00</p>
+          <div class="quantidade">
+            <button onclick="alterarQuantidade('quant-leite-ninho', -1)">-</button>
+            <input id="quant-leite-ninho" type="text" value="1" readonly />
+            <button onclick="alterarQuantidade('quant-leite-ninho', 1)">+</button>
+          </div>
+          <button class="pedir" onclick="adicionarPedido('Trufa de Leite Ninho', 4, 'quant-leite-ninho')">Pedir</button>
+        </div>
+
+        <div class="produto">
+          <h4>Trufa de Leite Ninho com Nutella</h4>
+          <p>R$ 4,00</p>
+          <div class="quantidade">
+            <button onclick="alterarQuantidade('quant-leite-ninho-nutella', -1)">-</button>
+            <input id="quant-leite-ninho-nutella" type="text" value="1" readonly />
+            <button onclick="alterarQuantidade('quant-leite-ninho-nutella', 1)">+</button>
+          </div>
+          <button class="pedir" onclick="adicionarPedido('Trufa de Leite Ninho com Nutella', 4, 'quant-leite-ninho-nutella')">Pedir</button>
+        </div>
+
+        <div class="produto">
+          <h4>Trufa de Beijinho</h4>
+          <p>R$ 4,00</p>
+          <div class="quantidade">
+            <button onclick="alterarQuantidade('quant-beijinho', -1)">-</button>
+            <input id="quant-beijinho" type="text" value="1" readonly />
+            <button onclick="alterarQuantidade('quant-beijinho', 1)">+</button>
+          </div>
+          <button class="pedir" onclick="adicionarPedido('Trufa de Beijinho', 4, 'quant-beijinho')">Pedir</button>
+        </div>
+
+        <div class="produto">
+          <h4>Trufa de Brigadeiro</h4>
+          <p>R$ 4,00</p>
+          <div class="quantidade">
+            <button onclick="alterarQuantidade('quant-brigadeiro', -1)">-</button>
+            <input id="quant-brigadeiro" type="text" value="1" readonly />
+            <button onclick="alterarQuantidade('quant-brigadeiro', 1)">+</button>
+          </div>
+          <button class="pedir" onclick="adicionarPedido('Trufa de Brigadeiro', 4, 'quant-brigadeiro')">Pedir</button>
+        </div>
+
+        <div class="produto">
+          <h4>Trufa de Maracujá</h4>
+          <p>R$ 4,00</p>
+          <div class="quantidade">
+            <button onclick="alterarQuantidade('quant-maracuja', -1)">-</button>
+            <input id="quant-maracuja" type="text" value="1" readonly />
+            <button onclick="alterarQuantidade('quant-maracuja', 1)">+</button>
+          </div>
+          <button class="pedir" onclick="adicionarPedido('Trufa de Maracujá', 4, 'quant-maracuja')">Pedir</button>
+        </div>
+
+        <div class="produto">
+          <h4>Trufa de Limão</h4>
+          <p>R$ 4,00</p>
+          <div class="quantidade">
+            <button onclick="alterarQuantidade('quant-limao', -1)">-</button>
+            <input id="quant-limao" type="text" value="1" readonly />
+            <button onclick="alterarQuantidade('quant-limao', 1)">+</button>
+          </div>
+          <button class="pedir" onclick="adicionarPedido('Trufa de Limão', 4, 'quant-limao')">Pedir</button>
+        </div>
+
+        <div class="produto">
+          <h4>Trufa de Paçoca</h4>
+          <p>R$ 4,00</p>
+          <div class="quantidade">
+            <button onclick="alterarQuantidade('quant-pacoca', -1)">-</button>
+            <input id="quant-pacoca" type="text" value="1" readonly />
+            <button onclick="alterarQuantidade('quant-pacoca', 1)">+</button>
+          </div>
+          <button class="pedir" onclick="adicionarPedido('Trufa de Paçoca', 4, 'quant-pacoca')">Pedir</button>
+        </div>
+
+        <div class="produto">
+          <h4>Trufa Dois Amores</h4>
+          <p>R$ 4,00</p>
+          <div class="quantidade">
+            <button onclick="alterarQuantidade('quant-dois-amores', -1)">-</button>
+            <input id="quant-dois-amores" type="text" value="1" readonly />
+            <button onclick="alterarQuantidade('quant-dois-amores', 1)">+</button>
+          </div>
+          <button class="pedir" onclick="adicionarPedido('Trufa Dois Amores', 4, 'quant-dois-amores')">Pedir</button>
+        </div>
+
+        <div class="produto">
+          <h4>Trufa de Morango</h4>
+          <p>R$ 4,00</p>
+          <div class="quantidade">
+            <button onclick="alterarQuantidade('quant-morango', -1)">-</button>
+            <input id="quant-morango" type="text" value="1" readonly />
+            <button onclick="alterarQuantidade('quant-morango', 1)">+</button>
+          </div>
+          <button class="pedir" onclick="adicionarPedido('Trufa de Morango', 4, 'quant-morango')">Pedir</button>
+        </div>
+
+        <div class="produto">
+          <h4>Trufa de Ovomaltine</h4>
+          <p>R$ 4,00</p>
+          <div class="quantidade">
+            <button onclick="alterarQuantidade('quant-ovomaltine', -1)">-</button>
+            <input id="quant-ovomaltine" type="text" value="1" readonly />
+            <button onclick="alterarQuantidade('quant-ovomaltine', 1)">+</button>
+          </div>
+          <button class="pedir" onclick="adicionarPedido('Trufa de Ovomaltine', 4, 'quant-ovomaltine')">Pedir</button>
+        </div>
+
+        <!-- BROWNIES -->
+        <div class="produto">
+          <h4>Brownie Tradicional</h4>
+          <p>R$ 6,00</p>
+          <div class="quantidade">
+            <button onclick="alterarQuantidade('quant-brownie-tradicional', -1)">-</button>
+            <input id="quant-brownie-tradicional" type="text" value="1" readonly />
+            <button onclick="alterarQuantidade('quant-brownie-tradicional', 1)">+</button>
+          </div>
+          <button class="pedir" onclick="adicionarPedido('Brownie Tradicional', 6, 'quant-brownie-tradicional')">Pedir</button>
+        </div>
+
+        <div class="produto">
+          <h4>Brownie com Nozes</h4>
+          <p>R$ 7,00</p>
+          <div class="quantidade">
+            <button onclick="alterarQuantidade('quant-brownie-nozes', -1)">-</button>
+            <input id="quant-brownie-nozes" type="text" value="1" readonly />
+            <button onclick="alterarQuantidade('quant-brownie-nozes', 1)">+</button>
+          </div>
+          <button class="pedir" onclick="adicionarPedido('Brownie com Nozes', 7, 'quant-brownie-nozes')">Pedir</button>
+        </div>
+
+        <div class="produto">
+          <h4>Brownie Recheado</h4>
+          <p>R$ 8,00</p>
+          <div class="quantidade">
+            <button onclick="alterarQuantidade('quant-brownie-recheado', -1)">-</button>
+            <input id="quant-brownie-recheado" type="text" value="1" readonly />
+            <button onclick="alterarQuantidade('quant-brownie-recheado', 1)">+</button>
+          </div>
+          <button class="pedir" onclick="adicionarPedido('Brownie Recheado', 8, 'quant-brownie-recheado')">Pedir</button>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="pedido">
+      <h2>🛒 Seu Pedido</h2>
+      <ul id="lista-pedidos"></ul>
+      <p id="total">Total: R$ 0,00</p>
+
+      <form id="form-pedido" class="form-pedido" onsubmit="event.preventDefault(); finalizarPedido();">
+        <label for="nomeCliente">Nome do Cliente:</label>
+        <input id="nomeCliente" type="text" placeholder="Seu nome" required />
+
+        <label>Forma de Retirada:</label>
+        <input id="retirada" type="radio" name="retiradaEntrega" value="Retirada" checked onchange="toggleEndereco()" />
+        <label for="retirada" class="radio-label">Retirada</label>
+        <input id="entrega" type="radio" name="retiradaEntrega" value="Entrega" onchange="toggleEndereco()" />
+        <label for="entrega" class="radio-label">Entrega</label>
+
+        <div id="enderecoDiv" style="display:none;">
+          <label for="enderecoCliente">Endereço para Entrega:</label>
+          <textarea id="enderecoCliente" placeholder="Digite seu endereço"></textarea>
+        </div>
+
+        <label for="pagamento">Forma de Pagamento:</label>
+        <select id="pagamento" required>
+          <option value="" disabled selected>Escolha uma forma</option>
+          <option value="PIX">PIX</option>
+          <option value="Dinheiro">Dinheiro</option>
+          <option value="Cartão">Cartão</option>
+        </select>
+
+        <button id="finalizar" type="submit">Finalizar Pedido</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Delícias do David - Todos os direitos reservados</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+/* visual limpo e igual ao que combinamos */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #fff5f8;
+  color: #333;
+}
+header {
+  background-color: #ff4d6d;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+h1, h2 { margin: 0 0 10px 0; }
+main {
+  padding: 20px;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+#menu { flex: 3; min-width: 320px; max-width: 760px; }
+#pedido {
+  flex: 1;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  min-width: 280px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill,minmax(180px,1fr));
+  gap: 15px;
+}
+.produto {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  padding: 10px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 140px;
+}
+.produto h4 { margin-bottom: 6px; color: #ff4d6d; }
+.produto p { font-weight: bold; margin-bottom: 8px; }
+.quantidade {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:8px;
+  margin-bottom:8px;
+}
+.quantidade button {
+  width:30px; height:30px; border:none; background:#ff4d6d; color:#fff;
+  font-weight:bold; font-size:18px; border-radius:5px; cursor:pointer;
+}
+.quantidade button:hover { background:#d93c57; }
+.quantidade input {
+  width:40px; text-align:center; font-size:16px; border:1px solid #ddd;
+  border-radius:5px; pointer-events:none; background:#f9f9f9;
+}
+button.pedir {
+  background:#ff4d6d; color:#fff; border:none; padding:8px; border-radius:5px;
+  cursor:pointer; width:100%; font-weight:bold;
+}
+button.pedir:hover { background:#d93c57; }
+#lista-pedidos {
+  list-style:none; padding-left:0; margin-bottom:15px; max-height:220px;
+  overflow-y:auto; border:1px solid #ddd; border-radius:5px; padding:10px;
+  background:#fff0f3;
+}
+#lista-pedidos li {
+  display:flex; justify-content:space-between; align-items:center; gap:8px;
+  padding:6px 4px; border-bottom:1px dashed rgba(0,0,0,0.05);
+}
+#lista-pedidos li:last-child { border-bottom: none; }
+.botao-remover {
+  background: transparent; border: none; color: #ff4d6d; cursor: pointer; font-weight:bold;
+}
+#total { font-weight:bold; margin-bottom:15px; font-size:1.05em; color:#ff4d6d; }
+form.form-pedido label { font-weight:bold; display:block; margin-top:10px; }
+form.form-pedido input[type="text"],
+form.form-pedido textarea,
+form.form-pedido select {
+  width:100%; padding:7px; border:1px solid #ddd; border-radius:5px; margin-top:4px;
+  box-sizing:border-box;
+}
+form.form-pedido textarea { resize:vertical; min-height:60px; }
+form.form-pedido input[type="radio"] { margin-left:10px; margin-right:4px; cursor:pointer; }
+form.form-pedido button#finalizar {
+  background:#28a745; color:#fff; padding:10px; border:none; border-radius:5px; cursor:pointer;
+  width:100%; font-weight:bold; margin-top:12px;
+}
+form.form-pedido button#finalizar:hover { background:#218838; }
+footer {
+  text-align:center; padding:15px; background:#ff4d6d; color:white; margin-top:30px; font-size:0.9em;
+}
